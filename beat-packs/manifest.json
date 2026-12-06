@@ -1,1 +1,125 @@
-{"v":1,"packs":[]}
+{
+  "v": 1,
+  "packs": [
+    {
+      "id": "s4",
+      "title": {
+        "ko": "숯불 야시장 · 밤의 앙코르",
+        "en": "Charcoal Night Market: Encore",
+        "ja": "炭火夜市・夜のアンコール"
+      },
+      "openAt": null,
+      "minApp": "0.1.0",
+      "pack": "s4/pack.json",
+      "sha256": "ad327703b86f33f4118b413afc09eed20ea5cfe03b9a8302ba1aaef666cd12fc",
+      "size": 5166285,
+      "files": [
+        {
+          "path": "music/c4e.mp3",
+          "sha256": "b7ab6b819ac8abb3e08d8795f7d8c436b43d8d85423167de2df5b486e7851280",
+          "size": 1172780
+        },
+        {
+          "path": "music/c4h.mp3",
+          "sha256": "520c57e19ed3d4987663dc44b45065bb3aba3a6ed590cee42be950ef653d94a4",
+          "size": 1202156
+        },
+        {
+          "path": "music/c4n.mp3",
+          "sha256": "a187451b1a830d15027aa448efbc3af26b354b46a284acf4e9cf331aa6f557a0",
+          "size": 1162412
+        },
+        {
+          "path": "music/c4x.mp3",
+          "sha256": "cc9c1d2c8f5812d0a08e2f25ab18bc63aa0b0003a76b6e902d0b9be3d7bc60a5",
+          "size": 1238444
+        },
+        {
+          "path": "img/board_s4.webp",
+          "sha256": "d2f93449846461893e9be489e82160d854da33f6d9a770e6e904cf1a6c8ff3b3",
+          "size": 70730
+        },
+        {
+          "path": "img/c4m1a.webp",
+          "sha256": "01355c20e64c99cdd5acc2f2edf04622a6e52187458260a274f3dcb60393fb5e",
+          "size": 57072
+        },
+        {
+          "path": "img/c4m2a.webp",
+          "sha256": "6f39363c6722408a62a9df169048a94ab780e2304a86a69212939da5eef61c45",
+          "size": 61678
+        },
+        {
+          "path": "img/c4m3a.webp",
+          "sha256": "b88ba172fbd7c5ab9953eb8e97cdf09e4e877c3c94ff1ed8e77801d308858ad0",
+          "size": 59488
+        },
+        {
+          "path": "img/c4m4a.webp",
+          "sha256": "7067f547ebe366fdf0c7ed30d787a35f41b3e9ce5f3aec24e7ae44e3ae93c3fa",
+          "size": 66664
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": {
+        "ko": "새벽 철판 · 불꽃 헤드라이너",
+        "en": "Dawn Griddle: Headliner",
+        "ja": "暁の鉄板・炎のヘッドライナー"
+      },
+      "openAt": null,
+      "minApp": "0.1.0",
+      "pack": "s5/pack.json",
+      "sha256": "a575c3242b35a600319661e4bcff1fbb60a77c87240e6e73949c5e6562fac1ea",
+      "size": 4881798,
+      "files": [
+        {
+          "path": "music/c5e.mp3",
+          "sha256": "8a10af977d9f956900ed77accdd396d4510e9fcebacefd992451123c2c1d3290",
+          "size": 1071980
+        },
+        {
+          "path": "music/c5h.mp3",
+          "sha256": "2fdd6bdf72c4e3d8d0e1c31ffb10b02f3a5c28f45b5d5d03b2ad14777f13c077",
+          "size": 1130156
+        },
+        {
+          "path": "music/c5n.mp3",
+          "sha256": "8ac6a39d70d1c3ed1385cda5967509ceac816cbbe0b5f4912fcbf19a7259c520",
+          "size": 1080044
+        },
+        {
+          "path": "music/c5x.mp3",
+          "sha256": "18bea0586f185c94b42ae12c159b81ab36e92194204f8324ec048e230628cfac",
+          "size": 1176812
+        },
+        {
+          "path": "img/board_s5.webp",
+          "sha256": "56365bd4aa2c23ae53c9fdd8750521d7416a1f7e6c4383a95199eab2a72249fa",
+          "size": 44714
+        },
+        {
+          "path": "img/c5m1a.webp",
+          "sha256": "bbd3a9b1469f1f8816624e7c9d59457dcde3cf1d3bea88a434a4163fd64187a3",
+          "size": 65132
+        },
+        {
+          "path": "img/c5m2a.webp",
+          "sha256": "0a18dca17618af57b3dc6fd3b753d49a032c2067dc61f2d1ba514257a2121dde",
+          "size": 63886
+        },
+        {
+          "path": "img/c5m3a.webp",
+          "sha256": "06ceffd763ccf1ae8e02d5b55d606a9b499b07dbe5808128bf4ddf9a444b4540",
+          "size": 66050
+        },
+        {
+          "path": "img/c5m4a.webp",
+          "sha256": "d00d2a2de3a27255abc3975b7383f0a81014835e066282fa220b9ccdff9e36e6",
+          "size": 71858
+        }
+      ]
+    }
+  ]
+}
